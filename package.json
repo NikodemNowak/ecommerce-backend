@@ -17,7 +17,7 @@
     "bcrypt": "^6.0.0",
     "bookshelf": "^1.2.0",
     "cors": "^2.8.5",
-    "csv-parse": "^6.1.0",
+    "csv-parse": "^7.0.2",
     "dotenv": "^17.2.3",
     "express": "^5.1.0",
     "http-status-codes": "^2.3.0",
